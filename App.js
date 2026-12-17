@@ -1,5 +1,7 @@
 import React from 'react';
 import {Platform, StatusBar, StyleSheet, Text, View} from 'react-native';
+import Motion from './Motion';
+import Product from './Product';
 
 const TOP_INSET =
   Platform.OS === 'android' ? (StatusBar.currentHeight ?? 24) : 44;
@@ -9,9 +11,9 @@ export default function App() {
     <View style={styles.container}>
       <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
       <Text style={styles.title}>CSW 434 Final Exam</Text>
-      <Text style={styles.subtitle}>
-        Initial React Native Android project is ready. Start coding in App.tsx.
-      </Text>
+     
+      <Motion /> 
+      <Product/>
     </View>
   );
 }
